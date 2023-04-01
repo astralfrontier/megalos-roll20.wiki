@@ -91,3 +91,7 @@ Each condition has a note on its effects, and a numeric field. This is the numbe
 **When you benefit from a condition**, click the yellow plus button. This will set the field to 2 (indicating two rounds left).
 
 When a round passes in combat, click the "One Round Passes" button at the bottom. This will reduce all conditions by 1, to a minimum of zero.
+
+# Problems and Fixes
+
+If the sheet size is too small to see, you can click on the magnifying glass at the very top right of the sheet window. This will let you adjust the zoom level for the sheet as a whole.
