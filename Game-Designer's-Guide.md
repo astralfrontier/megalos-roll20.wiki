@@ -10,4 +10,4 @@ Power types aren't hard-coded into the sheet, so it's easy to add new types. It'
 
 ## Aether Current dice
 
-Right now, the sheet has hard assumptions about how many aether current dice you'll have, and what status they can be in. You'd need to make some code changes to the sheet to update these assumptions.
+Right now, the sheet has hard assumptions about how many Aether Current dice you'll have, and what status they can be in. You'd need to make some code changes to the sheet to update these assumptions (such as tracking HEAT from Webs & Wires). Until then, you can use the "Available" and "Used" statuses, along with the Aether Current Rules text box, to keep track of status yourself.
