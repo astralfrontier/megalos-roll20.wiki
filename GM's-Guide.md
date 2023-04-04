@@ -2,9 +2,11 @@
 
 Right now the sheet doesn't do much for GMs. The things it would be nice to solve include:
 
-- Grit management (recommendation: put a text box in the Roll20 map)
+- Grit management
 - Initiative tracking (the sheet could interact with Roll20's initiative, but doesn't)
 - Enemy stats
+
+You can find a Grit and initiative tracking tool here: https://megalos.astralfrontier.org/gm
 
 ## Token Tracking
 
