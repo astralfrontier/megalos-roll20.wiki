@@ -1,0 +1,1 @@
+The README covers the basics of adapting the sheet to another system: https://github.com/astralfrontier/megalos-roll20/blob/main/README.md
