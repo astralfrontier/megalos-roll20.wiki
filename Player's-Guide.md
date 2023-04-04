@@ -92,6 +92,12 @@ Each condition has a note on its effects, and a numeric field. This is the numbe
 
 When a round passes in combat, click the "One Round Passes" button at the bottom. This will reduce all conditions by 1, to a minimum of zero.
 
+# Combat Effects
+
+You can check the box to "show combat effects". This will bring up a list of modifiers to dice rolls. Combat Effects are shown on every page of the sheet where there's a relevant roll action. Aside from the visibility toggle, you can toggle individual effects on and off at any time.
+
+Right now only one is supported: Advantage and Disadvantage on rolls. This modifier applies to almost all rolls, including soaks, saves, attacks, skills, and trait re-rolls. It does not apply to Aether Current dice.
+
 # Problems and Fixes
 
-If the sheet size is too small to see, you can click on the magnifying glass at the very top right of the sheet window. This will let you adjust the zoom level for the sheet as a whole.
+- If the sheet size is too small to see, you can click on the magnifying glass at the very top right of the sheet window. This will let you adjust the zoom level for the sheet as a whole.
