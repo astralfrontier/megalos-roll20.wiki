@@ -1,3 +1,15 @@
+# Creating and Importing Characters
+
+You can either create a character by filling in values on the sheet, or by importing a character built at https://megalos.astralfrontier.org/character
+
+To import a character:
+
+1. Go through the character process on the web tool
+2. On the "Sheet" tab at the end, click "Export"
+3. On the Roll20 character sheet, click the gear tab (⚙️) at the top
+4. Copy the JSON data from the "Export" window into the "Import" window in the sheet
+5. Click "Import"
+
 # Character Tab
 
 ## Character Profile
