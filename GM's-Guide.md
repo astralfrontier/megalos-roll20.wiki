@@ -12,3 +12,9 @@ Individual conditions and statuses each have their own attribute, so you could c
 ## NPCs and Opponents
 
 You can create a character sheet for opponents. There's a tab with an Ogre icon that will show the sheet statistics in a style similar to enemy stat-blocks from the game book. You can make attack and soak rolls from this view, manage HP and other attributes, and so on.
+
+Changes from the regular sheet:
+
+- This view does not include Armor HP, as that's only for Main Characters
+- There's a new "Movement" input, which will auto-complete for things like "Normal", "Slow", "Flying", etc. but can hold anything
+- The character's name and class are shown, e.g. if you put "Beast (Hydra)" into Class, you'd see "**Horrid Hydra** - Beast (Hydra)". Calling is not displayed.
