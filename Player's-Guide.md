@@ -98,7 +98,10 @@ Some statuses and conditions will appear on the sheet, or be displayed alongside
 
 You can check the box to "show combat effects". This will bring up a list of modifiers to dice rolls. Combat Effects are shown on every page of the sheet where there's a relevant roll action. Aside from the visibility toggle, you can toggle individual effects on and off at any time.
 
-Right now only one is supported: Advantage and Disadvantage on rolls. This modifier applies to almost all rolls, including soaks, saves, attacks, skills, and trait re-rolls. It does not apply to Aether Current dice.
+Right now two effects are supported:
+
+- Advantage and Disadvantage on rolls. This modifier applies to almost all rolls, including soaks, saves, attacks, skills, and trait re-rolls. It does not apply to Aether Current dice.
+- A flat bonus to all Soak rolls (e.g. from artifacts)
 
 # Problems and Fixes
 
