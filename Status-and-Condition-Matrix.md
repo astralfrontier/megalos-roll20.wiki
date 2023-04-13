@@ -1,3 +1,5 @@
+“Shown on sheet” means the condition or status appears somewhere appropriate on the character sheet. “Shown while rolling” means it is mentioned when you make a die roll, as a reminder to include its effects. “Added to die rolls” means it’s included in the actual roll, and you don’t need to do anything special to account for it.
+
 | Status/Condition | Shown on sheet | Shown while rolling | Added to die rolls |
 |------------------|----------------|---------------------|--------------------|
 | AFRAID           |                | Attacks             |                    |
