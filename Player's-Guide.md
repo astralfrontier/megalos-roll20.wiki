@@ -26,7 +26,7 @@ The checkbox next to each row in Bonds is to indicate the Stressed status for th
 
 The text area below the weapon name can contain anything. You can enter a description of the weapon, a reminder of its stats, or anything you want.
 
-Add your role's auto-attack damage and your weapon's damage bonus, and put the total into Core Damage. At this time, the sheet does _not_ automatically determine base damage from your calling.
+Add your role's auto-attack damage and your weapon's damage bonus, and put the total into Core Damage. At this time, the sheet does _not_ automatically determine base damage from your role.
 
 **To make an attack**, click the red button next to "Weapon Dice". You will be asked for your target's defense number.
 
