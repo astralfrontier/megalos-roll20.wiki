@@ -1,4 +1,4 @@
-“Shown on sheet” means the condition or status appears somewhere appropriate on the character sheet. “Shown while rolling” means it is mentioned when you make a die roll, as a reminder to include its effects. “Added to die rolls” means it’s included in the actual roll, and you don’t need to do anything special to account for it.
+“Shown on sheet” means the condition or status appears somewhere appropriate on the character sheet. “Shown while rolling” means it is printed in chat when you make a die roll, as a reminder to include its effects. “Added to die rolls” means it’s included in the actual roll, and you don’t need to do anything special to account for it.
 
 This table is correct as of sheet version 0.22.1
 
