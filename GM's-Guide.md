@@ -7,7 +7,7 @@ The most likely attributes you might want to appear on tokens are:
 - **armor_hp** (the character's Armor HP)
 - **hp** (the character's own HP)
 
-Individual conditions and statuses each have their own attribute, so you could choose to show that value as well.
+Individual conditions and statuses each have their own attribute, so you could choose to show that value as well. Condition attributes are named `condition_<condition name>` and hold the number of turns remaining on the condition. Statuses are named `status_save_<status>` and hold the save value, e.g. "WOUNDED (10)" would be an attribute named `status_save_wounded` with a value of 10.
 
 ## NPCs and Opponents
 
