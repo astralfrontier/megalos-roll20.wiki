@@ -14,7 +14,7 @@ The checkbox next to each row in Bonds is to indicate the Stressed status for th
 
 The text area below the weapon name can contain anything. You can enter a description of the weapon, a reminder of its stats, or anything you want.
 
-Core Damage should be a combination of your role's damage and the weapon's damage. At this time, the sheet does _not_ automatically factor in your role when rolling damage.
+Core Damage should be a combination of your role's auto-attack damage and the weapon's damage. At this time, the sheet does _not_ automatically factor in your role when displaying damage.
 
 **To make an attack**, click the red button next to "Weapon Dice". You will be asked for your target's defense number.
 
