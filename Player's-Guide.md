@@ -76,8 +76,6 @@ The power description is free-form, letting you fill in whatever notes about the
 
 # Conditions Tab
 
-None of the conditions or statuses affect any die rolls! You must factor these in yourself.
-
 ## Statuses
 
 Each status has a note on its effects, and a numeric field. This field is the severity of the status. When a status affects you, put the severity into this field.
@@ -91,6 +89,10 @@ Each condition has a note on its effects, and a numeric field. This is the numbe
 **When you benefit from a condition**, click the yellow plus button. This will set the field to 2 (indicating two rounds left).
 
 When a round passes in combat, click the "One Round Passes" button at the bottom. This will reduce all conditions by 1, to a minimum of zero.
+
+## Displaying and Applying
+
+Some statuses and conditions will appear on the sheet, or be displayed alongside rolls, or even directly affect rolls. See [[Status and Condition Matrix]] for specifics.
 
 # Combat Effects
 
