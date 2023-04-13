@@ -88,7 +88,7 @@ The power description is free-form, letting you fill in whatever notes about the
 
 # Conditions Tab
 
-Some statuses and conditions will appear elsewhere on the sheet, or be displayed alongside rolls. Some will directly modify die rolls for you. See [[Status and Condition Matrix]] for specifics.
+Some statuses and conditions will also appear elsewhere on the sheet when you've marked them, or be displayed alongside rolls as a reminder to take them into account. Some will directly modify die rolls for you. See [[Status and Condition Matrix]] for specifics.
 
 ## Statuses
 
