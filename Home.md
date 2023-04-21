@@ -1,3 +1,5 @@
+This is the support wiki for the MEGALOS tabletop RPG, available here: https://mataramg.itch.io/megalos
+
 This wiki covers several topics:
 
 * How to use the MEGALOS sheet for players: [[Player's Guide]]
